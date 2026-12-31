@@ -1,0 +1,26 @@
+{
+  "desc": {
+    "message": "Bloque les publicités vidéo de YouTube avant leur lancement et masque les bannières."
+  },
+  "toggle": {
+    "message": "Bloquer les publicités"
+  },
+  "refreshNote": {
+    "message": "Actualisez YouTube après ce changement."
+  },
+  "version": {
+    "message": "Version"
+  },
+  "active": {
+    "message": "Le bloqueur est actif sur cette page"
+  },
+  "inactive": {
+    "message": "Le bloqueur n'est pas actif sur cette page. Actualisez YouTube."
+  },
+  "removed": {
+    "message": "Données publicitaires supprimées"
+  },
+  "leaked": {
+    "message": "Publicités non bloquées"
+  }
+}

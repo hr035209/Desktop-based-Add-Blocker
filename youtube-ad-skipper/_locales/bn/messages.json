@@ -1,0 +1,26 @@
+{
+  "desc": {
+    "message": "YouTube-এর ভিডিও অ্যাড শুরু হওয়ার আগেই আটকায় এবং ব্যানার অ্যাড লুকায়।"
+  },
+  "toggle": {
+    "message": "অ্যাড ব্লক চালু"
+  },
+  "refreshNote": {
+    "message": "বদলানোর পর YouTube রিফ্রেশ করুন।"
+  },
+  "version": {
+    "message": "সংস্করণ"
+  },
+  "active": {
+    "message": "এই পেজে ব্লকার চলছে"
+  },
+  "inactive": {
+    "message": "এই পেজে ব্লকার চলছে না। YouTube রিফ্রেশ করুন।"
+  },
+  "removed": {
+    "message": "বাদ দেওয়া অ্যাড-তথ্য"
+  },
+  "leaked": {
+    "message": "ঢুকে পড়া অ্যাড"
+  }
+}

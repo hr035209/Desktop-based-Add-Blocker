@@ -1,0 +1,53 @@
+My YouTube Ad Skipper - Install guide (English)
+
+1. Extract the zip to a permanent place. Do not move or delete the folder later.
+     Windows : right-click > Extract All
+     macOS   : double-click
+     Linux   : right-click > Extract Here, or: unzip youtube-ad-skipper.zip
+
+2. Add it to your browser.
+   Chrome, Edge, Brave, Chromium (111 or newer)
+     - Open chrome://extensions (Edge: edge://extensions, Brave: brave://extensions)
+     - Remove any older version of this extension
+     - Turn on Developer mode
+     - Click Load unpacked and choose the youtube-ad-skipper folder
+   Firefox (128 or newer)
+     - Open about:debugging#/runtime/this-firefox
+     - Click Load Temporary Add-on and choose manifest.json
+     - Firefox removes it on exit, so repeat this each time
+   Safari is not supported.
+   Linux Snap/Flatpak browsers: keep the folder in a normal, non-hidden place
+   inside your home folder.
+
+3. Close every YouTube window and open it again.
+   Click the extension icon to see its version and status.
+
+------------------------------------------------------------
+
+My YouTube Ad Skipper - ইনস্টল নির্দেশিকা (বাংলা)
+
+ধাপ ১: zip খুলুন
+  Windows : ফাইলে রাইট-ক্লিক > Extract All
+  macOS   : ফাইলে ডাবল-ক্লিক
+  Linux   : রাইট-ক্লিক > Extract Here, অথবা টার্মিনালে: unzip youtube-ad-skipper.zip
+  ফোল্ডারটা স্থায়ী জায়গায় রাখুন (যেমন Documents)। পরে মুছবেন বা সরাবেন না।
+
+ধাপ ২: ব্রাউজারে যোগ করুন
+  Chrome, Edge, Brave, Chromium (তিন সিস্টেমেই এক নিয়ম)
+    1. chrome://extensions খুলুন (Edge: edge://extensions, Brave: brave://extensions)
+    2. এই এক্সটেনশনের পুরোনো সংস্করণ থাকলে Remove করুন
+    3. Developer mode চালু করুন
+    4. Load unpacked চেপে youtube-ad-skipper ফোল্ডারটা বেছে নিন
+
+  Firefox 128 বা নতুন (তিন সিস্টেমেই এক নিয়ম)
+    1. about:debugging#/runtime/this-firefox খুলুন
+    2. Load Temporary Add-on চেপে ফোল্ডারের manifest.json বেছে নিন
+    Firefox বন্ধ করলে এটা মুছে যায়, প্রতিবার আবার যোগ করতে হয়।
+
+  Safari: এই প্যাকেজ সরাসরি চলে না। Mac-এ Chrome, Edge, Brave বা Firefox ব্যবহার করুন।
+
+  Linux-এ Snap বা Flatpak ব্রাউজার ফোল্ডার খুঁজে না পেলে ফোল্ডারটা
+  হোম ফোল্ডারের ভেতরে সাধারণ (লুকানো নয় এমন) জায়গায় রাখুন।
+
+ধাপ ৩: YouTube-এর সব জানালা বন্ধ করে আবার খুলুন
+  এক্সটেনশনের আইকনে চাপলে সংস্করণ ও ব্লকারের অবস্থা দেখা যাবে।

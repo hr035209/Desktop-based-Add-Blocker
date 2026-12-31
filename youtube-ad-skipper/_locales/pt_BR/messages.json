@@ -1,0 +1,26 @@
+{
+  "desc": {
+    "message": "Bloqueia os anúncios em vídeo do YouTube antes de começarem e oculta os banners."
+  },
+  "toggle": {
+    "message": "Bloquear anúncios"
+  },
+  "refreshNote": {
+    "message": "Atualize o YouTube depois de mudar isto."
+  },
+  "version": {
+    "message": "Versão"
+  },
+  "active": {
+    "message": "O bloqueador está ativo nesta página"
+  },
+  "inactive": {
+    "message": "O bloqueador não está ativo nesta página. Atualize o YouTube."
+  },
+  "removed": {
+    "message": "Dados de anúncios removidos"
+  },
+  "leaked": {
+    "message": "Anúncios não bloqueados"
+  }
+}
