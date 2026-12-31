@@ -1,0 +1,26 @@
+{
+  "desc": {
+    "message": "在 YouTube 视频广告开始前将其拦截，并隐藏横幅广告。"
+  },
+  "toggle": {
+    "message": "拦截广告"
+  },
+  "refreshNote": {
+    "message": "更改后请刷新 YouTube。"
+  },
+  "version": {
+    "message": "版本"
+  },
+  "active": {
+    "message": "拦截器正在此页面运行"
+  },
+  "inactive": {
+    "message": "拦截器未在此页面运行。请刷新 YouTube。"
+  },
+  "removed": {
+    "message": "已移除的广告数据"
+  },
+  "leaked": {
+    "message": "未拦截的广告"
+  }
+}

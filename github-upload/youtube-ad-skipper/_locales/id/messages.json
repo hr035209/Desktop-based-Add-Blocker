@@ -1,0 +1,26 @@
+{
+  "desc": {
+    "message": "Memblokir iklan video YouTube sebelum dimulai dan menyembunyikan iklan banner."
+  },
+  "toggle": {
+    "message": "Blokir iklan"
+  },
+  "refreshNote": {
+    "message": "Muat ulang YouTube setelah mengubah ini."
+  },
+  "version": {
+    "message": "Versi"
+  },
+  "active": {
+    "message": "Pemblokir berjalan di halaman ini"
+  },
+  "inactive": {
+    "message": "Pemblokir tidak berjalan di halaman ini. Muat ulang YouTube."
+  },
+  "removed": {
+    "message": "Data iklan yang dihapus"
+  },
+  "leaked": {
+    "message": "Iklan yang lolos"
+  }
+}

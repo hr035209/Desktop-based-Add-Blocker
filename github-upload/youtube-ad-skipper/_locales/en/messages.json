@@ -1,0 +1,26 @@
+{
+  "desc": {
+    "message": "Blocks YouTube video ads before they start and hides banner ads."
+  },
+  "toggle": {
+    "message": "Block ads"
+  },
+  "refreshNote": {
+    "message": "Refresh YouTube after changing this."
+  },
+  "version": {
+    "message": "Version"
+  },
+  "active": {
+    "message": "Blocker is running on this page"
+  },
+  "inactive": {
+    "message": "Blocker is not running on this page. Refresh YouTube."
+  },
+  "removed": {
+    "message": "Ad entries removed"
+  },
+  "leaked": {
+    "message": "Ads that got through"
+  }
+}
